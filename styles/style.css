@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.list {
+  margin: 50px;
+}
+
+.list1 {
+  background-color: aqua;
+}
+
+.list2 {
+  background-color: rgb(204, 230, 38);
+}
+
+.list3 {
+  background-color: rgb(81, 4, 246);
+}
+
+.list4 {
+  background-color: rgb(155, 12, 12);
+}
+
+.list5 {
+  background-color: rgb(20, 204, 17);
+}
